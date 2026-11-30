@@ -839,10 +839,18 @@
       "norli_url": "https://www.norli.no/boker/aktuelt-og-anbefalt/kritikerroste-boker/terningkast-5/den-ungarske-nasjonens-sikkerhet-9788202903824",
       "bluesky_post": "https://bsky.app/profile/norlidaddy.bsky.social/post/3n3htm6rijx2y",
       "reviewed_at": "2026-11-29T18:23:40.144943+00:00"
+    },
+    {
+      "ean": "9788234728068",
+      "title": "Resten av livet",
+      "author": "Norman-Stormbringer, Hege",
+      "norli_url": "https://www.norli.no/boker/skjonnlitteratur/romaner/nye-romaner/resten-av-livet-9788234728068",
+      "bluesky_post": "https://bsky.app/profile/norlidaddy.bsky.social/post/3n3ktkvdyac2i",
+      "reviewed_at": "2026-11-30T23:00:56.274523+00:00"
     }
   ],
   "stats": {
-    "total_reviews": 105,
-    "total_posted": 105
+    "total_reviews": 106,
+    "total_posted": 106
   }
 }
