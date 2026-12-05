@@ -847,10 +847,18 @@
       "norli_url": "https://www.norli.no/boker/skjonnlitteratur/romaner/nye-romaner/resten-av-livet-9788234728068",
       "bluesky_post": "https://bsky.app/profile/norlidaddy.bsky.social/post/3n3ktkvdyac2i",
       "reviewed_at": "2026-11-30T23:00:56.274523+00:00"
+    },
+    {
+      "ean": "9788284422329",
+      "title": "25 rett hjem",
+      "author": "\u00d8verli, Frode",
+      "norli_url": "https://www.norli.no/boker/aktuelt-og-anbefalt/signerte-boker/humor-og-illustrert/25-rett-hjem-9788284422329",
+      "bluesky_post": "https://bsky.app/profile/norlidaddy.bsky.social/post/3n3wwsmgm2r2a",
+      "reviewed_at": "2026-12-05T18:30:53.002978+00:00"
     }
   ],
   "stats": {
-    "total_reviews": 106,
-    "total_posted": 106
+    "total_reviews": 107,
+    "total_posted": 107
   }
 }
