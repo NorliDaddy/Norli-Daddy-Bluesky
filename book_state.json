@@ -855,10 +855,18 @@
       "norli_url": "https://www.norli.no/boker/aktuelt-og-anbefalt/signerte-boker/humor-og-illustrert/25-rett-hjem-9788284422329",
       "bluesky_post": "https://bsky.app/profile/norlidaddy.bsky.social/post/3n3wwsmgm2r2a",
       "reviewed_at": "2026-12-05T18:30:53.002978+00:00"
+    },
+    {
+      "ean": "9788234729027",
+      "title": "Kirja",
+      "author": "Nesb\u00f8, Sivert N.",
+      "norli_url": "https://www.norli.no/boker/skjonnlitteratur/romaner/nye-romaner/kirja-9788234729027",
+      "bluesky_post": "https://bsky.app/profile/norlidaddy.bsky.social/post/3n44idmrpgr26",
+      "reviewed_at": "2026-12-07T23:27:56.042177+00:00"
     }
   ],
   "stats": {
-    "total_reviews": 107,
-    "total_posted": 107
+    "total_reviews": 108,
+    "total_posted": 108
   }
 }
