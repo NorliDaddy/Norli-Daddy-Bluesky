@@ -887,10 +887,18 @@
       "norli_url": "https://www.norli.no/boker/skjonnlitteratur/romaner/nye-romaner/en-sjanse-til-9788203460807",
       "bluesky_post": "https://bsky.app/profile/norlidaddy.bsky.social/post/3n4ls52dxz72v",
       "reviewed_at": "2026-12-14T01:33:08.747552+00:00"
+    },
+    {
+      "ean": "9788248946793",
+      "title": "Det flammende korset",
+      "author": "Ekeberg, Jan Ove",
+      "norli_url": "https://www.norli.no/boker/skjonnlitteratur/romaner/nye-romaner/det-flammende-korset-9788248946793",
+      "bluesky_post": "https://bsky.app/profile/norlidaddy.bsky.social/post/3n4ovzzg5452s",
+      "reviewed_at": "2026-12-15T07:21:01.372360+00:00"
     }
   ],
   "stats": {
-    "total_reviews": 111,
-    "total_posted": 111
+    "total_reviews": 112,
+    "total_posted": 112
   }
 }
